@@ -1,0 +1,14 @@
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Databases and Data
+chroma_db/
+data/
+evaluation_results.csv
+
+# Python Cache
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+langchain_chroma==1.1.0
+langchain_classic==1.0.8
+langchain_community==0.4.2
+langchain_core==1.4.9
+langchain_google_genai==4.2.7
+langchain_ollama==1.1.0
+langchain_text_splitters==1.1.2
+rank_bm25
+pypdf
+python-dotenv==1.2.2

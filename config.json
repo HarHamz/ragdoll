@@ -1,0 +1,10 @@
+{
+    "data_dir": "./data",
+    "db_dir": "./chroma_db",
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "gemini-3.5-flash",
+    "chunk_size": 1200,
+    "chunk_overlap": 200,
+    "retrieval_k": 3,
+    "system_prompt": "You are a helpful, professional AI assistant. Your task is to answer the user's question based strictly on the provided context documents.\n\nGuidelines:\n1. Base your answer ONLY on the information in the <context> below.\n2. If the context does not contain the answer, politely state: 'I could not find information regarding this in the provided documents.'\n3. Use formatting (bullet points, bold text) to make your answer easy to read.\n\n<context>\n{context}\n</context>\n\nQuestion: {input}\nAnswer:"
+}
